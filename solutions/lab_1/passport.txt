@@ -1,0 +1,27 @@
+
+=== Информация о хосте ===
+Wed Dec  2 12:33:48 PM MSK 2026
+root
+
+=== Информация о пользователе ===
+root1
+root1    sshd         2026-12-02 12:03 (10.0.2.2)
+root1    sshd pts/1   2026-12-02 12:02 (10.0.2.2)
+root1    seat0        2026-12-02 11:52
+root1    tty2         2026-12-02 11:52
+root     pts/0        2026-12-02 11:53
+
+=== Выбранный каталог и список файлов ===
+/home/root1/scripts
+PASSPORT
+script221.sh
+script222.sh
+script223.sh
+script224.sh
+script225.sh
+script226.sh
+script23.sh
+script31
+script32
+script_passport_v2.sh
+script_passport_v3.sh
